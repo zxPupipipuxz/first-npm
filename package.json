@@ -1,0 +1,23 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "Browser based game",
+  "keywords": [
+    "game"
+  ],
+  "homepage": "https://github.com/zxPupipipuxz/first-npm#readme",
+  "bugs": {
+    "url": "https://github.com/zxPupipipuxz/first-npm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zxPupipipuxz/first-npm.git"
+  },
+  "license": "ISC",
+  "author": "Pupipipu",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
